@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venzo - Diseñada para avanzar</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Sección Principal Hero (100vh) -->
+  <main class="hero-section">
+    <!-- Capa 1: Fondo de la sección (Manejado por CSS) -->
+    <div class="hero-bg-layer"></div>
+
+    <!-- Capa 2: Contenido de la interfaz de usuario (z-index superior) -->
+    <div class="hero-ui-layer">
+      <!-- Encabezado con Logo y Navegación -->
+      <header class="header">
+        <div class="logo-container">
+          <img src="logo.png" alt="Venzo" class="logo-image">
+        </div>
+        <nav class="nav">
+          <a href="#inicio" class="nav-link">Inicio</a>
+          <a href="#especificaciones" class="nav-link">Especificaciones</a>
+          <a href="#sobre-nosotros" class="nav-link">Sobre Nosotros</a>
+          <a href="#contacto" class="nav-link">Contacto</a>
+        </nav>
+      </header>
+
+      <!-- Contenido Central (Título y Subtítulo) -->
+      <div class="hero-content">
+        <h1 class="hero-title">Diseñada para avanzar</h1>
+        <p class="hero-subtitle">La nueva Amphion combina rendimiento, tecnología y confort para acompañarte en cada kilómetro.</p>
+      </div>
+
+      <!-- Botón de Llamado a la Acción Superpuesto -->
+      <button class="btn-primary">Conocé más</button>
+    </div>
+  </main>
+
+  <!-- Sección de Beneficios (Benefits Bar) -->
+  <section class="benefits-bar">
+    <div class="benefit-item reveal">
+      <div class="benefit-icon">
+        <!-- Ícono Rayo (Rendimiento) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+      </div>
+      <div class="benefit-text">
+        <h3>Rendimiento eficiente</h3>
+        <p>Respuesta ágil y rápida para cada desafío.</p>
+      </div>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-icon">
+        <!-- Ícono Escudo Check (Seguridad) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zm-2-9l-3-3 1.41-1.41L10 10.17l4.59-4.59L16 7l-6 6z"/>
+        </svg>
+      </div>
+      <div class="benefit-text">
+        <h3>Seguridad y control</h3>
+        <p>Estabilidad y confianza en todo momento.</p>
+      </div>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-icon">
+        <!-- Ícono Hoja (Estructura Liviana) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+          <path d="M17 8C8 10 5.9 16.1 5.1 18c-.1.3-.4.3-.5.1-.3-.6-.6-1.5-.6-2.5 0-3.9 3.1-7.7 8-9.6C11.5 5.8 11 5.4 10.5 5 5.3 7 2 11.8 2 17c0 2.8 1.1 5.3 3 7h1v-4c1-2 4-6 9-7 0 1 .5 1.5 1 2 4.2-1.8 7-6.2 7-11 0-2.2-.8-4.3-2-6-1.2 1.7-2 3.8-2 6z"/>
+        </svg>
+      </div>
+      <div class="benefit-text">
+        <h3>Estructura liviana</h3>
+        <p>Mayor agilidad para desplazarte con facilidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Aventura (AMPHION) -->
+  <section class="adventure-section" id="sobre-nosotros">
+    <div class="adventure-container">
+      <div class="adventure-content reveal">
+        <span class="adventure-overline">Donde empieza la adrenalina</span>
+        <h2 class="adventure-title">AMPHION</h2>
+        <p class="adventure-description">Una bici diseñada para quienes buscan dar el salto de nivel. Con componentes de alto rendimiento y una configuración preparada para la aventura, la Venzo Amphion es la compañera ideal para conquistar terrenos exigentes con confianza.</p>
+      </div>
+      <div class="adventure-image-wrapper reveal">
+        <img src="adventure.jpg" alt="Aventura Venzo Amphion" class="adventure-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Estadísticas (Stats) -->
+  <section class="stats-section">
+    <div class="stats-header reveal">
+      <h2 class="stats-title">Lo que impulsa cada recorrido</h2>
+      <p class="stats-subtitle">Características pensadas para brindar una experiencia de conducción más eficiente y segura.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <span class="stat-number">29"</span>
+        <span class="stat-label">Rodado MTB</span>
+      </div>
+      <div class="stat-divider reveal"></div>
+      <div class="stat-card reveal">
+        <span class="stat-number">160 mm</span>
+        <span class="stat-label">Disco de freno</span>
+      </div>
+      <div class="stat-divider reveal"></div>
+      <div class="stat-card reveal">
+        <span class="stat-number">21</span>
+        <span class="stat-label">Velocidades</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Detalles Tecnológicos (Tecnología que marca la diferencia) -->
+  <section class="tech-section" id="especificaciones">
+    <h2 class="tech-title reveal">Tecnología que marca la diferencia</h2>
+    
+    <div class="tech-container reveal">
+      <!-- Imagen de la Bicicleta -->
+      <div class="tech-image-wrapper">
+        <img src="tech-bike.png" alt="Detalles Tecnológicos de Venzo" class="tech-bike-image">
+        
+        <!-- Puntos Calientes / Detalles (Absolute overlay en Desktop, lista en Mobile) -->
+        
+        <!-- Detalle 1: Asiento ergonómico (Top Left) -->
+        <div class="bike-detail detail-saddle">
+          <div class="detail-combo-box">
+            <div class="detail-label-pill">Asiento ergonómico</div>
+            <div class="detail-desc-box">
+              Diseñado para mejorar la comodidad y reducir la fatiga durante recorridos prolongados.
+            </div>
+          </div>
+          <svg class="detail-pointer-line" width="90" height="20">
+            <line x1="0" y1="10" x2="80" y2="10" stroke="#9BE006" stroke-width="2" />
+            <circle cx="80" cy="10" r="4" fill="#9BE006" />
+          </svg>
+        </div>
+
+        <!-- Detalle 2: Transmisión Shimano (Top Right) -->
+        <div class="bike-detail detail-transmission">
+          <svg class="detail-pointer-line" width="90" height="40">
+            <line x1="90" y1="10" x2="10" y2="30" stroke="#9BE006" stroke-width="2" />
+            <circle cx="10" cy="30" r="4" fill="#9BE006" />
+          </svg>
+          <div class="detail-combo-box">
+            <div class="detail-label-pill">Transmisión Shimano 21 velocidades</div>
+            <div class="detail-desc-box">
+              Permite adaptarse a diferentes pendientes y superficies con cambios suaves y una respuesta eficiente.
+            </div>
+          </div>
+        </div>
+
+        <!-- Detalle 3: Rodado 29 (Bottom Left) -->
+        <div class="bike-detail detail-wheel">
+          <div class="detail-combo-box">
+            <div class="detail-label-pill">Rodado 29"</div>
+            <div class="detail-desc-box">
+              Mayor estabilidad y tracción, permitiendo superar obstáculos con más facilidad en terrenos irregulares.
+            </div>
+          </div>
+          <svg class="detail-pointer-line" width="95" height="20">
+            <line x1="0" y1="10" x2="85" y2="10" stroke="#9BE006" stroke-width="2" />
+            <circle cx="85" cy="10" r="4" fill="#9BE006" />
+          </svg>
+        </div>
+
+        <!-- Detalle 4: Frenos a disco (Bottom Right) -->
+        <div class="bike-detail detail-brakes">
+          <svg class="detail-pointer-line" width="90" height="30">
+            <line x1="90" y1="20" x2="10" y2="10" stroke="#9BE006" stroke-width="2" />
+            <circle cx="10" cy="10" r="4" fill="#9BE006" />
+          </svg>
+          <div class="detail-combo-box">
+            <div class="detail-label-pill">Frenos a disco 160 mm</div>
+            <div class="detail-desc-box">
+              Brindan una frenada potente y precisa para mantener el control en descensos y curvas exigentes.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Sección 1: Acércate al detalle (Carousel 1) -->
+  <section class="details-carousel-section reveal" id="detalles">
+    <h2 class="carousel-section-title">Acércate al detalle</h2>
+    
+    <div class="carousel-container" id="carousel-details">
+      <!-- Flecha Izquierda -->
+      <button class="carousel-btn prev-btn" aria-label="Anterior">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="24" height="24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+      
+      <!-- Contenedor Desplazable del Slide -->
+      <div class="carousel-wrapper">
+        <div class="carousel-track">
+          <!-- Slide 1: Ruedas -->
+          <div class="carousel-slide active">
+            <div class="slide-image-container">
+              <img src="frame-ruedas.png" alt="Ruedas y cubiertas" class="slide-img">
+            </div>
+            <h3 class="slide-label">Ruedas y cubiertas</h3>
+          </div>
+          <!-- Slide 2: Asiento -->
+          <div class="carousel-slide">
+            <div class="slide-image-container">
+              <img src="frame-asiento.png" alt="Asiento" class="slide-img slide-img-portrait">
+            </div>
+            <h3 class="slide-label">Asiento</h3>
+          </div>
+          <!-- Slide 3: Manubrio -->
+          <div class="carousel-slide">
+            <div class="slide-image-container">
+              <img src="frame-manubrio.png" alt="Manubrio" class="slide-img">
+            </div>
+            <h3 class="slide-label">Manubrio</h3>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Flecha Derecha -->
+      <button class="carousel-btn next-btn" aria-label="Siguiente">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="24" height="24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+      
+      <!-- Indicadores inferiores (Dots) -->
+      <div class="carousel-dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 2: Banner con gradiente verde editable -->
+  <section class="gradient-banner reveal">
+    <div class="gradient-banner-content">
+      <p class="gradient-banner-text">El equilibrio perfecto entre rendimiento y control.</p>
+    </div>
+  </section>
+
+  <!-- Sección 3: Segundo carrusel (Aventura/Paisajes) -->
+  <section class="adventure-carousel-section reveal">
+    <div class="adv-carousel-container" id="carousel-adventure">
+      <div class="adv-carousel-track">
+        <!-- Slide 1: Bosque Profundo -->
+        <div class="adv-slide active">
+          <img src="slide-bosque.jpg" alt="Bosque profundo" class="adv-slide-img">
+          <div class="adv-slide-content">
+            <h3 class="adv-slide-title">Bosque profundo,<br><span class="highlight-green">tracción inigualable.</span></h3>
+            <p class="adv-slide-desc">Dominá los terrenos húmedos y las curvas más cerradas con un agarre que te mantiene firme en el camino.</p>
+          </div>
+        </div>
+        <!-- Slide 2: Senda Técnica -->
+        <div class="adv-slide">
+          <img src="slide-senda.jpg" alt="Senda técnica" class="adv-slide-img">
+          <div class="adv-slide-content">
+            <h3 class="adv-slide-title">Senda técnica,<br><span class="highlight-green">control total.</span></h3>
+            <p class="adv-slide-desc">Superá pendientes pronunciadas y descensos rocosos con la respuesta inmediata de una suspensión diseñada para el límite.</p>
+          </div>
+        </div>
+        <!-- Slide 3: Horizontes Infinitos -->
+        <div class="adv-slide">
+          <img src="slide-horizontes.jpg" alt="Horizontes infinitos" class="adv-slide-img">
+          <div class="adv-slide-content">
+            <h3 class="adv-slide-title">Horizontes infinitos,<br><span class="highlight-green">resistencia sin fin.</span></h3>
+            <p class="adv-slide-desc">Convertí el ripio y el polvo en tu propia pista. Diseñada para mantener el ritmo donde el asfalto termina.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Indicadores inferiores -->
+      <div class="adv-carousel-dots">
+        <span class="adv-dot active" data-index="0"></span>
+        <span class="adv-dot" data-index="1"></span>
+        <span class="adv-dot" data-index="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 4: Preguntas frecuentes (FAQ Accordions) -->
+  <section class="faq-section reveal" id="preguntas-frecuentes">
+    <div class="faq-container">
+      <div class="faq-left">
+        <h2 class="faq-section-title">Preguntas<br>frecuentes</h2>
+      </div>
+      <div class="faq-right">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿La Amphion es adecuada para principiantes?</span>
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sí, su diseño versátil permite disfrutarla tanto si estás dando tus primeros pasos en el MTB como si ya tuvieras experiencia.
+            </div>
+          </div>
+        </div>
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Qué mantenimiento requiere?</span>
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Se recomienda realizar una limpieza regular de la cadena y la transmisión, lubricar los componentes móviles después de cada lavado y verificar la presión de aire de las llantas y los amortiguadores antes de cada salida para prolongar su vida útil.
+            </div>
+          </div>
+        </div>
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Puedo usarla fuera de senderos y caminos de tierra?</span>
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ¡Por supuesto! Aunque la Amphion está diseñada para brillar en terrenos de montaña y ripio, su geometría cómoda y transmisión versátil te permitirán usarla en ciclovías urbanas y pavimentos con total comodidad.
+            </div>
+          </div>
+        </div>
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cómo elijo el talle adecuado?</span>
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              El talle adecuado depende principalmente de tu estatura física: S (para personas entre 1.55m y 1.68m), M (entre 1.69m y 1.79m) y L (para estaturas a partir de 1.80m). Consulta nuestro manual o visita una tienda oficial para realizar una prueba ergonómica en persona.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 5: Footer -->
+  <footer class="footer reveal">
+    <div class="footer-container">
+      <div class="footer-left">
+        <img src="logo.png" alt="Venzo" class="footer-logo">
+        <p class="footer-copyright">© 2026 Venzo. Todos los derechos reservados.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <h4>Enlaces</h4>
+          <a href="#inicio">Inicio</a>
+          <a href="#especificaciones">Especificaciones</a>
+          <a href="#sobre-nosotros">Sobre Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p>info@venzo.com.ar</p>
+          <p>Buenos Aires, Argentina</p>
+          <p>+54 11 1234-5678</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts para interacciones y scroll reveal -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      // 1. Script para revelado con scroll (IntersectionObserver)
+      const revealElements = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: "0px 0px -40px 0px"
+      });
+      revealElements.forEach(el => observer.observe(el));
+
+      // 2. Script del Primer Carrusel (Detalles)
+      const detailsCarousel = document.getElementById("carousel-details");
+      if (detailsCarousel) {
+        const track = detailsCarousel.querySelector(".carousel-track");
+        const slides = Array.from(detailsCarousel.querySelectorAll(".carousel-slide"));
+        const prevBtn = detailsCarousel.querySelector(".prev-btn");
+        const nextBtn = detailsCarousel.querySelector(".next-btn");
+        const dots = Array.from(detailsCarousel.querySelectorAll(".dot"));
+        let currentIndex = 0;
+
+        function updateDetailsCarousel(index) {
+          slides.forEach((slide, i) => {
+            slide.classList.remove("active");
+            dots[i].classList.remove("active");
+            if (i === index) {
+              slide.classList.add("active");
+              dots[i].classList.add("active");
+            }
+          });
+          // Mover pista horizontalmente
+          track.style.transform = `translateX(-${index * 100}%)`;
+          currentIndex = index;
+        }
+
+        prevBtn.addEventListener("click", () => {
+          let newIndex = currentIndex - 1;
+          if (newIndex < 0) newIndex = slides.length - 1;
+          updateDetailsCarousel(newIndex);
+        });
+
+        nextBtn.addEventListener("click", () => {
+          let newIndex = currentIndex + 1;
+          if (newIndex >= slides.length) newIndex = 0;
+          updateDetailsCarousel(newIndex);
+        });
+
+        dots.forEach(dot => {
+          dot.addEventListener("click", (e) => {
+            const targetIndex = parseInt(e.target.dataset.index);
+            updateDetailsCarousel(targetIndex);
+          });
+        });
+      }
+
+      // 3. Script del Segundo Carrusel (Aventura Autoplay)
+      const adventureCarousel = document.getElementById("carousel-adventure");
+      if (adventureCarousel) {
+        const track = adventureCarousel.querySelector(".adv-carousel-track");
+        const slides = Array.from(adventureCarousel.querySelectorAll(".adv-slide"));
+        const dots = Array.from(adventureCarousel.querySelectorAll(".adv-dot"));
+        let currentIndex = 0;
+        let autoplayInterval;
+
+        function updateAdventureCarousel(index) {
+          slides.forEach((slide, i) => {
+            slide.classList.remove("active");
+            dots[i].classList.remove("active");
+            if (i === index) {
+              slide.classList.add("active");
+              dots[i].classList.add("active");
+            }
+          });
+          track.style.transform = `translateX(-${index * 100}%)`;
+          currentIndex = index;
+        }
+
+        function startAutoplay() {
+          stopAutoplay();
+          autoplayInterval = setInterval(() => {
+            let newIndex = currentIndex + 1;
+            if (newIndex >= slides.length) newIndex = 0;
+            updateAdventureCarousel(newIndex);
+          }, 5000);
+        }
+
+        function stopAutoplay() {
+          if (autoplayInterval) clearInterval(autoplayInterval);
+        }
+
+        dots.forEach(dot => {
+          dot.addEventListener("click", (e) => {
+            const targetIndex = parseInt(e.target.dataset.index);
+            updateAdventureCarousel(targetIndex);
+            startAutoplay(); // Reiniciar timer
+          });
+        });
+
+        startAutoplay();
+      }
+
+      // 4. Script para Preguntas Frecuentes (FAQ Accordion)
+      const faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach(item => {
+        const questionBtn = item.querySelector(".faq-question");
+        
+        // Hover en Escritorio
+        item.addEventListener("mouseenter", () => {
+          if (window.innerWidth > 768) {
+            faqItems.forEach(i => {
+              if (i !== item) i.classList.remove("active");
+            });
+            item.classList.add("active");
+          }
+        });
+        
+        // Click (para Celulares y soporte de click en desktop)
+        questionBtn.addEventListener("click", (e) => {
+          e.preventDefault();
+          const isActive = item.classList.contains("active");
+          faqItems.forEach(i => i.classList.remove("active"));
+          if (!isActive) {
+            item.classList.add("active");
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
